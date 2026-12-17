@@ -1748,7 +1748,7 @@ footer {
 }
 
 .reel-wrapper {
-  max-width: min(700px, 90%, 88vh);
+  max-width: 960px;
   margin: 0 auto;
   aspect-ratio: 16 / 9;
 }
